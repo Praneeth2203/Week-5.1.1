@@ -1,3 +1,4 @@
+# prime number checking using non recursion method.
 def is_prime(n):
     if n<=1:
         return False
